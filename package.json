@@ -6,11 +6,12 @@
   ],
   "scripts": {
     "build": "npm run build --workspaces",
-    "dev": "npm run dev --workspaces"
+    "dev": "concurrently \"npm run -w @card-clash/server\" \"npm run -w @card-clash/client\""
   },
   "devDependencies": {
-    "typescript": "^5.0.0",
+    "@types/node": "^20.0.0",
+    "concurrently": "^9.2.1",
     "eslint": "^8.0.0",
-    "@types/node": "^20.0.0"
+    "typescript": "^5.0.0"
   }
 }
